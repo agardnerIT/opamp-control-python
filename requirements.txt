@@ -1,0 +1,12 @@
+# The generated files in proto/ were produced by protoc 34.1 and need
+# protobuf >= 7.34.1 at runtime.
+protobuf>=7.34.1
+websockets>=15
+fastapi>=0.110
+uvicorn>=0.29
+
+# Demo app: OTel SDK with the OTLP/HTTP exporters for traces and logs.
+opentelemetry-sdk>=1.42
+opentelemetry-exporter-otlp-proto-http>=1.42
+# Pulls in opentelemetry-proto, which receiver.py uses to decode incoming OTLP.
+opentelemetry-exporter-otlp>=1.42
