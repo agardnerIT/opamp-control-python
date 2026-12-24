@@ -31,7 +31,7 @@ Available on `http://localhost:4319`
 python receiver.py
 ```
 
-## 2. Start OpAMP server / control layer
+### 2. Start OpAMP server / control layer
 
 Available on `http://localhost:7777`
 
@@ -39,7 +39,7 @@ Available on `http://localhost:7777`
 python sampler-control.py
 ```
 
-## 3. Start Telemetry Generator
+### 3. Start Telemetry Generator
 
 Headless service, nothing to see in a browser.
 
