@@ -26,7 +26,7 @@ ACCEPTS_REMOTE_CONFIG = 0x02
 REPORTS_STATUS = 0x01
 REPORTS_EFFECTIVE_CONFIG = 0x04
 
-STATS_CAPABILITY = "io.agardnerit.samplerdemo.stats"
+STATS_CAPABILITY = "net.agardner.samplerdemo.stats"
 CONFIG_FILE = "sampler.rules.json"
 
 # Every traffic bucket is a plain percentage — no always-keep special cases.
